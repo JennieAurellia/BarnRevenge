@@ -1,25 +1,51 @@
 using UnityEngine;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
-{   
+{
     [SerializeField] private EntityPlayer entityPlayer;
-    [SerializeField] private float speed;
 
-    void Start()
+    private Rigidbody2D rb;
+    private PlayerInteraction interaction;
+    private Vector2 input;
+
+    private void Awake()
     {
-        entityPlayer = GetComponent<EntityPlayer>();
-        speed = entityPlayer.MoveSpeed;
+        rb = GetComponent<Rigidbody2D>();
+        if (entityPlayer == null) entityPlayer = GetComponent<EntityPlayer>();
+        interaction = GetComponent<PlayerInteraction>();
     }
 
-    void Update()
+    private void Update()
     {
-        float horizontalInput = Input.GetAxis("Horizontal");
-        var x = horizontalInput * speed * Time.deltaTime;
+        bool canMove = Time.timeScale != 0f
+                       && !entityPlayer.IsDead
+                       && (interaction == null || !interaction.IsBusy);
 
-        float verticalInput = Input.GetAxis("Vertical");
-        var y = verticalInput * speed * Time.deltaTime;
+        input = canMove ? ReadInput() : Vector2.zero;
+    }
 
-        var xyz = new Vector3(x, y, 0f);
-        transform.Translate(xyz);
+    private void FixedUpdate()
+    {
+        rb.linearVelocity = input * entityPlayer.MoveSpeed;
+    }
+
+    private Vector2 ReadInput()
+    {
+#if ENABLE_INPUT_SYSTEM
+        var k = Keyboard.current;
+        if (k == null) return Vector2.zero;
+
+        float x = ((k.dKey.isPressed || k.rightArrowKey.isPressed) ? 1f : 0f)
+                - ((k.aKey.isPressed || k.leftArrowKey.isPressed) ? 1f : 0f);
+        float y = ((k.wKey.isPressed || k.upArrowKey.isPressed) ? 1f : 0f)
+                - ((k.sKey.isPressed || k.downArrowKey.isPressed) ? 1f : 0f);
+        return new Vector2(x, y).normalized;
+#else
+        return new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")).normalized;
+#endif
     }
 }

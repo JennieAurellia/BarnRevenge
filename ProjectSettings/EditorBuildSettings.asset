@@ -6,11 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainMenu.unity
-    guid: 3c2b0444bd3eb6843817ccaa7813d544
+    path: Assets/Scenes/Menu.unity
+    guid: 4f2c419cbafb29942b69ca469ea4146b
   - enabled: 1
-    path: Assets/Scenes/Siang.unity
+    path: Assets/Scenes/Day.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Night.unity
+    guid: 05c1834406044b747b5181d08d3b391e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

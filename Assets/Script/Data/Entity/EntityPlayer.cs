@@ -1,18 +1,29 @@
+using System;
 using UnityEngine;
 
 public class EntityPlayer : MonoBehaviour
 {
-    private Entity entity = new Entity();
+    private readonly Entity entity = new Entity();
+
     private float _maxHP;
     private float _playerHP;
     private float _moveSpeed;
     private float _ATK;
     private float _ATKSpeed;
-    private float coin = 1000f;
-    private float _soul = 1000f;
-    
+    private bool died;
+
+    public event Action OnDied;
+
+    public bool IsDead => died;
+    public float MaxHP => _maxHP;
+    public float PlayerHP => _playerHP;
+    public float MoveSpeed => _moveSpeed;
+    public float ATK => _ATK;
+    public float ATKSpeed => _ATKSpeed;
+
     private void Awake()
     {
+        // Nilai cadangan kalau GameManager belum ada
         _maxHP = entity.HP;
         _playerHP = _maxHP;
         _moveSpeed = entity.moveSpeed;
@@ -20,84 +31,50 @@ public class EntityPlayer : MonoBehaviour
         _ATKSpeed = entity.ATKSpeed;
     }
 
-    public float PlayerHP
-    { 
-        get { return _playerHP; } 
-        set 
-        { 
-            if (value < 0) 
-            { 
-                _playerHP = 0; 
-            } 
-            else if (value > _maxHP) 
-            { 
-                _playerHP = _maxHP;
-            } 
-            else 
-            { 
-                _playerHP = value; 
-            }
-        } 
+    private void Start()
+    {
+        if (GameManager.Instance == null) return;
+        ApplyStats(true);
+        GameManager.Instance.OnUpgraded += HandleUpgraded;
     }
 
-    public float MoveSpeed
+    private void OnDestroy()
     {
-        get { return _moveSpeed; }
-        set { _moveSpeed = value; }
+        if (GameManager.Instance != null)
+            GameManager.Instance.OnUpgraded -= HandleUpgraded;
     }
 
-    public float ATK
+    private void HandleUpgraded(Upgrades u)
     {
-        get { return _ATK; }
-        set { _ATK = value; }
+        ApplyStats(false);
     }
 
-    public float ATKSpeed
+    // Stat dihitung dari level skill. refillHP = true hanya saat pertama kali muncul.
+    // Saat upgrade, HP sekarang bertambah sebesar kenaikan HP maksimal.
+    private void ApplyStats(bool refillHP)
     {
-        get { return _ATKSpeed; }
-        set { _ATKSpeed = value; }
+        var gm = GameManager.Instance;
+        float oldMax = _maxHP;
+
+        _maxHP = GameBalance.PlayerMaxHp(gm.skillHp.level);
+        _moveSpeed = GameBalance.PlayerMoveSpeed(gm.skillMoveSpeed.level);
+        _ATK = GameBalance.PlayerAttack(gm.skillAtk.level);
+        _ATKSpeed = GameBalance.PlayerAttackSpeed(gm.skillAtkSpeed.level);
+
+        if (refillHP) _playerHP = _maxHP;
+        else _playerHP = Mathf.Clamp(_playerHP + (_maxHP - oldMax), 0f, _maxHP);
     }
 
-    public float Coin
+    // Dipanggil musuh saat menyerang
+    public void TakeDamage(float dmg)
     {
-        get { return coin; }
-        set { coin = value; }
-    }
+        if (died) return;
 
-    public float soul
-    {
-        get { return _soul; }
-        set
+        _playerHP = Mathf.Max(0f, _playerHP - dmg);
+        if (_playerHP <= 0f)
         {
-            _soul = value;
-        }
-    }
-    
-    private bool IsEnoughCurrency(float curr, float cost)
-    {
-        return curr - cost > 0;
-    }
-
-    public float sellItem(Item item)
-    {
-        coin += item.sellValue;
-        Debug.Log("Selling " + item.name + " at value: " + item.sellValue + " at level: " + item.level);
-        return coin;
-    }
-
-    public float upgradeItem(Item item)
-    {
-        if (IsEnoughCurrency(coin, item.upgradeCost))
-        {
-            coin -= item.upgradeCost;
-            Debug.Log("Buying Upgrade for " + item.name + " at cost: " + item.upgradeCost + " at level: " + item.level);
-            item.Upgrade();
-            return coin;
-        }
-        else
-        {
-            Debug.Log("Not enough coin to upgrade the item.");
-            return coin;
+            died = true;
+            if (OnDied != null) OnDied();
         }
     }
 }

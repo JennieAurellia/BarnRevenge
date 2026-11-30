@@ -4,10 +4,10 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Susu
-  - Telur
-  - Lemak Babi
-  - Bulu Domba
+  - Item
+  - Npc
+  - Cashier
+  - Animal
   layers:
   - Default
   - TransparentFX

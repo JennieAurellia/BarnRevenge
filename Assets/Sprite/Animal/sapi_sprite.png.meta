@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: b71cfc24a58230143a6f0093826742c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7204506722768166233
+    second: sapi_sprite_0
+  - first:
+      213: 6766976136200506681
+    second: sapi_sprite_1
+  - first:
+      213: -8242862664620762966
+    second: sapi_sprite_2
+  - first:
+      213: -2818944888911687666
+    second: sapi_sprite_3
+  - first:
+      213: 3170600204337846047
+    second: sapi_sprite_4
+  - first:
+      213: 2314021223748181209
+    second: sapi_sprite_5
+  - first:
+      213: 3862139126805989173
+    second: sapi_sprite_6
+  - first:
+      213: -1027436888495294503
+    second: sapi_sprite_7
+  - first:
+      213: -7783669796041965105
+    second: sapi_sprite_8
+  - first:
+      213: 7968956516306759528
+    second: sapi_sprite_9
+  - first:
+      213: -7892167941726459990
+    second: sapi_sprite_10
+  - first:
+      213: 5528977891139723707
+    second: sapi_sprite_11
+  - first:
+      213: -476268917693382780
+    second: sapi_sprite_12
+  - first:
+      213: -77845899992218313
+    second: sapi_sprite_13
+  - first:
+      213: 7626247919150671142
+    second: sapi_sprite_14
+  - first:
+      213: -2457238541028093565
+    second: sapi_sprite_15
+  - first:
+      213: 5873386786495229569
+    second: sapi_sprite_16
+  - first:
+      213: -5454968356173680770
+    second: sapi_sprite_17
+  - first:
+      213: 3998468929292479664
+    second: sapi_sprite_18
+  - first:
+      213: -2444676553448577552
+    second: sapi_sprite_19
+  - first:
+      213: -3481107280657703835
+    second: sapi_sprite_20
+  - first:
+      213: 605669765486393338
+    second: sapi_sprite_21
+  - first:
+      213: -4460557577079815611
+    second: sapi_sprite_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sapi_sprite_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 7
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d928871bc8bf360800000000000000
+      internalID: 7204506722768166233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 7
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dc6c161f029ed50800000000000000
+      internalID: 6766976136200506681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 7
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa813fe34187b9d80800000000000000
+      internalID: -8242862664620762966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 7
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0014071f8811e8d0800000000000000
+      internalID: -2818944888911687666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_4
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 7
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f179658561c300c20800000000000000
+      internalID: 3170600204337846047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_5
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 7
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc9934fa0e0d1020800000000000000
+      internalID: 2314021223748181209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_6
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 7
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5378866c213199530800000000000000
+      internalID: 3862139126805989173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_7
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 3
+        width: 49
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7fa10f79fcdb1f0800000000000000
+      internalID: -1027436888495294503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_8
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 3
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc14bf56f89daf390800000000000000
+      internalID: -7783669796041965105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_9
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 2
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86faff0fabb679e60800000000000000
+      internalID: 7968956516306759528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_10
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 3
+        width: 47
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa72bad4213697290800000000000000
+      internalID: -7892167941726459990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 2
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb12f542910eabc40800000000000000
+      internalID: 5528977891139723707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_12
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f735751f3f369f0800000000000000
+      internalID: -476268917693382780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_13
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 6
+        width: 53
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7354ebff09f6beef0800000000000000
+      internalID: -77845899992218313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_14
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 6
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625a90ea310e5d960800000000000000
+      internalID: 7626247919150671142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_15
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 4
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3811f91e09226edd0800000000000000
+      internalID: -2457238541028093565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_16
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 5
+        width: 60
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e658de926728150800000000000000
+      internalID: 5873386786495229569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_17
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 2
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f65458e2f0c44b0800000000000000
+      internalID: -5454968356173680770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 2
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc2aef6e4a6d7730800000000000000
+      internalID: 3998468929292479664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_19
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 3
+        width: 49
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5a8f880a3c21ed0800000000000000
+      internalID: -2444676553448577552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c1f573f5f90bfc0800000000000000
+      internalID: -3481107280657703835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7b2075175c76800800000000000000
+      internalID: 605669765486393338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sapi_sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 1
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5420bf5448ae812c0800000000000000
+      internalID: -4460557577079815611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sapi_sprite_0: 7204506722768166233
+      sapi_sprite_1: 6766976136200506681
+      sapi_sprite_10: -7892167941726459990
+      sapi_sprite_11: 5528977891139723707
+      sapi_sprite_12: -476268917693382780
+      sapi_sprite_13: -77845899992218313
+      sapi_sprite_14: 7626247919150671142
+      sapi_sprite_15: -2457238541028093565
+      sapi_sprite_16: 5873386786495229569
+      sapi_sprite_17: -5454968356173680770
+      sapi_sprite_18: 3998468929292479664
+      sapi_sprite_19: -2444676553448577552
+      sapi_sprite_2: -8242862664620762966
+      sapi_sprite_20: -3481107280657703835
+      sapi_sprite_21: 605669765486393338
+      sapi_sprite_22: -4460557577079815611
+      sapi_sprite_3: -2818944888911687666
+      sapi_sprite_4: 3170600204337846047
+      sapi_sprite_5: 2314021223748181209
+      sapi_sprite_6: 3862139126805989173
+      sapi_sprite_7: -1027436888495294503
+      sapi_sprite_8: -7783669796041965105
+      sapi_sprite_9: 7968956516306759528
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
